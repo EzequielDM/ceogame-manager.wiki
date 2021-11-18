@@ -4,6 +4,11 @@ Here you will find information about all commands currently available on CEOGAME
 Summary:
 - [valor](#valor)
 - [pagar](#pagar)
+- [marketing](#marketing)
+- [nempresas](#nempresas)
+- [rodada](#rodada)
+- [emails](#emails)
+- [turnos](#turnos)
 
 ### valor
 Usage: `valor`
