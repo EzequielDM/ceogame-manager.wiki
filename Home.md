@@ -1,7 +1,7 @@
 # CEOGAME Manager Wiki
 Welcome to CEOMANAGER's Wiki, here you'll find information about all commands currently available on CEOGAME Manager.
 
-Current version: 1.4.0
+Current version: 1.4.1
 
 Number of commands: 9
 
